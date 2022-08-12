@@ -1,3 +1,3 @@
 ## app.param()
 
-### app.param([name], callback)
+**app.param([name], callback)**
